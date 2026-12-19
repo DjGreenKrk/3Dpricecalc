@@ -19,7 +19,7 @@ On Windows use `gradlew.bat` instead of `./gradlew`. Debug builds are for testin
 
 ## Public testing
 
-Use fictional prices and projects. Report the inputs, units, expected and actual output, Android version and app version. Do not include real customer details, invoices, or personal spreadsheets. The AppSheet reference material is not a required build dependency and must be reviewed before publication.
+Use fictional prices and projects. Report the inputs, units, expected and actual output, Android version and app version. Do not include real customer details, invoices, or personal spreadsheets. Personal AppSheet spreadsheets, screenshots and IDE metadata are excluded from the current source tree. The app already includes generic example projects and materials; no personal reference database is needed to build or test it. Historical commits may still contain the original personal reference material.
 
 ## License
 

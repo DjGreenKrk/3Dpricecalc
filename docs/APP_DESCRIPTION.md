@@ -142,14 +142,6 @@ Prepare the app for future synchronization with cloud backend.
 
 ---
 
-# Notes
+# Reference materials
 
-The Excel file contains the original AppSheet database tables.
-
-The screenshots show:
-
-* list views,
-* detail views,
-* edit forms,
-* navigation structure,
-* relations between entities.
+Private AppSheet spreadsheets and screenshots are not included. The Android app uses illustrative seed data from its source; they are not required build assets.
